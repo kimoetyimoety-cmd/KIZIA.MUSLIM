@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keutamaan Sholat - KIZIA.MUSLIM</title>
+
+  <style>
+    /* Reset dasar */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header & Logo */
+    .top-header {
+      background-color: #ffffff;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .brand-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 24px;
+      font-weight: bold;
+      color: #3D2218;
+      line-height: 1.2;
+    }
+
+    .brand-tagline {
+      font-size: 12px;
+      color: #666;
+    }
+
+    .btn-donasi {
+      background-color: #0d5c3e;
+      color: #ffffff;
+      padding: 8px 18px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .btn-donasi:hover {
+      background-color: #09422c;
+    }
+
+    /* Bar Navigasi Utama */
+    .navbar {
+      background-color: #A86952;
+      padding: 0 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-link {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 14px 16px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .nav-link:hover {
+      background-color: #3D2218;
+    }
+
+    /* Dropdown Menu */
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #ffffff;
+      min-width: 210px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      list-style: none;
+      border-top: 3px solid #d4af37;
+    }
+
+    .nav-item:hover .dropdown-menu {
+      display: block;
+    }
+
+    .dropdown-menu li a {
+      display: block;
+      padding: 10px 16px;
+      color: #333;
+      text-decoration: none;
+      font-size: 14px;
+      border-bottom: 1px solid #f0f0f0;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .dropdown-menu li a:hover {
+      background-color: #f4f6f9;
+      color: #3D2218;
+      padding-left: 20px;
+    }
+
+    /* Form Pencarian */
+    .search-box {
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      padding: 6px 12px;
+      border: none;
+      border-radius: 4px 0 0 4px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .search-box button {
+      padding: 6px 12px;
+      border: none;
+      background-color: #d4af37;
+      color: #3D2218;
+      font-weight: bold;
+      border-radius: 0 4px 4px 0;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .search-box button:hover {
+      background-color: #3D2218;
+      color: white;
+    }
+
+    /* Kontainer Konten */
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: #ffffff;
+      padding: 30px 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .container h1 {
+      color: #3D2218;
+      margin-bottom: 15px;
+      font-size: 26px;
+      border-bottom: 2px solid #d4af37;
+      padding-bottom: 10px;
+    }
+
+    .container h2 {
+      color: #3D2218;
+      font-size: 21px;
+      margin-top: 25px;
+      margin-bottom: 10px;
+    }
+
+    .penjelasan-justify {
+      text-align: justify;
+      text-justify: inter-word;
+      font-size: 15px;
+      color: #444;
+      margin-bottom: 15px;
+    }
+
+    /* Gambar */
+    .gambar-materi {
+      display: block;
+      width: 100%;
+      max-width: 750px;
+      height: 350px;
+      object-fit: cover;
+      margin: 20px auto;
+      border-radius: 8px;
+    }
+
+    /* Kotak Dalil */
+    .dalil {
+      background-color: #f5eee5;
+      border-left: 5px solid #A86952;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 5px;
+    }
+
+    .arab {
+      font-size: 25px;
+      text-align: right;
+      line-height: 2;
+      color: #3D2218;
+      margin-bottom: 12px;
+    }
+
+    .dalil p {
+      margin-bottom: 10px;
+      text-align: justify;
+    }
+
+    /* Daftar Keutamaan */
+    .keutamaan-list {
+      padding-left: 25px;
+      margin: 15px 0;
+    }
+
+    .keutamaan-list li {
+      margin-bottom: 12px;
+      color: #444;
+    }
+
+    /* Kesimpulan */
+    .kesimpulan {
+      background-color: #f5eee5;
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 5px solid #d4af37;
+      margin-top: 20px;
+      color: #3D2218;
+      font-weight: 600;
+      text-align: justify;
+    }
+
+    /* Responsif */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px 5%;
+      }
+
+      .nav-menu {
+        flex-direction: column;
+      }
+
+      .search-box {
+        margin-top: 10px;
+      }
+
+      .search-box input {
+        width: 100%;
+      }
+
+      .container {
+        margin: 15px;
+        padding: 20px;
+      }
+
+      .gambar-materi {
+        height: 250px;
+      }
+
+      .container h1 {
+        font-size: 23px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="top-header">
+    <a href="#" class="brand-wrapper">
+
+      <img src="1.PNG" alt="Logo Muslim.or.id" class="brand-logo">
+
+      <div class="brand-text">
+        <span class="brand-title">Muslim.or.id</span>
+        <span class="brand-tagline">
+          Memurnikan Aqidah Menebarkan Sunnah
+        </span>
+      </div>
+
+    </a>
+
+    <a href="#donasi" class="btn-donasi">Donasi Dakwah</a>
+  </header>
+
+  <!-- Navigasi Utama -->
+  <nav class="navbar">
+    <ul class="nav-menu">
+
+      <li class="nav-item">
+        <a href="INDEX.HTML" class="nav-link">Beranda</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="keutamaan.html" class="nav-link">keutamaan sholat</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="sifat.HTML" class="nav-link">sifat sholat nabi</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="tata.HTML" class="nav-link">tata cara sholat</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="12.HTML" class="nav-link">12 doa iftitah</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="dzikir.HTML" class="nav-link">Dzikir setelah sholat</a>
+      </li>
+
+    </ul>
+
+    <!-- Kotak Pencarian -->
+    <form class="search-box" action="#" method="GET">
+      <input type="text" placeholder="Cari artikel...">
+      <button type="submit">Cari</button>
+    </form>
+  </nav>
+
+  <!-- Area Konten -->
+  <main class="container">
+
+    <h1>KEUTAMAAN SHOLAT WAJIB DAN SUNNAH</h1>
+
+    <center>
+      <img src="orng sholat.JFIF"
+           alt="Ilustrasi ibadah sholat"
+           class="gambar-materi">
+    </center>
+
+    <h2>1. Pengertian Sholat Wajib</h2>
+
+    <p class="penjelasan-justify">
+      Sholat wajib adalah ibadah yang harus dilaksanakan oleh
+      setiap muslim yang telah memenuhi syarat wajib sholat.
+      Sholat wajib terdiri dari lima waktu, yaitu Subuh,
+      Zuhur, Asar, Magrib, dan Isya. Sholat merupakan salah
+      satu rukun Islam dan menjadi bentuk ketaatan seorang
+      hamba kepada Allah SWT.
+    </p>
+
+    <h2>2. Keutamaan Sholat Wajib</h2>
+
+    <p class="penjelasan-justify">
+      Sholat wajib memiliki banyak keutamaan bagi kehidupan
+      seorang muslim. Selain menjadi kewajiban, sholat juga
+      menjadi sarana untuk mendekatkan diri kepada Allah SWT.
+      Berikut beberapa keutamaannya:
+    </p>
+
+    <ul class="keutamaan-list">
+      <li>
+        <b>Menghapus dosa:</b> Sholat lima waktu menjadi
+        sebab dihapuskannya dosa-dosa kecil di antara
+        waktu sholat apabila seseorang menjauhi dosa besar.
+      </li>
+
+      <li>
+        <b>Menjadi cahaya:</b> Orang yang menjaga sholatnya
+        akan mendapatkan cahaya, bukti, dan keselamatan
+        pada hari kiamat.
+      </li>
+
+      <li>
+        <b>Mencegah perbuatan keji dan mungkar:</b>
+        Sholat yang dikerjakan dengan benar dapat
+        membimbing seseorang menjauhi perbuatan buruk.
+      </li>
+
+      <li>
+        <b>Mendekatkan diri kepada Allah:</b> Melalui sholat,
+        seorang muslim selalu mengingat dan berdoa kepada
+        Allah SWT.
+      </li>
+    </ul>
+
+    <h2>3. Dalil tentang Keutamaan Sholat Wajib</h2>
+
+    <div class="dalil">
+
+      <p class="arab">
+        وَأَقِمِ الصَّلَاةَ إِنَّ الصَّلَاةَ تَنْهَىٰ
+        عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ
+      </p>
+
+      <p>
+        <b>Artinya:</b> "Dan laksanakanlah sholat.
+        Sesungguhnya sholat itu mencegah dari perbuatan
+        keji dan mungkar."
+      </p>
+
+      <p><b>(QS. Al-Ankabut: 45)</b></p>
+
+    </div>
+
+    <div class="dalil">
+
+      <p class="arab">
+        وَالصَّلَاةُ نُورٌ
+      </p>
+
+      <p>
+        <b>Artinya:</b> "Sholat adalah cahaya."
+      </p>
+
+      <p><b>(HR. Muslim no. 223)</b></p>
+
+      <p>
+        Hadis ini menjelaskan bahwa sholat merupakan
+        cahaya bagi seorang muslim.
+      </p>
+
+    </div>
+
+    <h2>4. Pengertian Sholat Sunnah</h2>
+
+    <p class="penjelasan-justify">
+      Sholat sunnah adalah sholat yang dianjurkan untuk
+      dikerjakan oleh umat Islam, tetapi tidak diwajibkan.
+      Orang yang mengerjakannya mendapatkan pahala,
+      sedangkan orang yang meninggalkannya tidak berdosa.
+      Sholat sunnah menjadi amalan tambahan untuk
+      mendekatkan diri kepada Allah SWT.
+    </p>
+
+    <h2>5. Macam-Macam Sholat Sunnah</h2>
+
+    <ul class="keutamaan-list">
+
+      <li>
+        <b>Sholat Rawatib:</b> Sholat sunnah yang dikerjakan
+        sebelum atau sesudah sholat wajib.
+      </li>
+
+      <li>
+        <b>Sholat Tahajud:</b> Sholat sunnah malam yang
+        dikerjakan setelah bangun tidur.
+      </li>
+
+      <li>
+        <b>Sholat Dhuha:</b> Sholat sunnah yang dikerjakan
+        pada waktu pagi setelah matahari terbit.
+      </li>
+
+      <li>
+        <b>Sholat Witir:</b> Sholat sunnah dengan jumlah
+        rakaat ganjil yang menjadi penutup sholat malam.
+      </li>
+
+      <li>
+        <b>Sholat Tarawih:</b> Sholat sunnah yang dikerjakan
+        pada malam bulan Ramadan.
+      </li>
+
+    </ul>
+
+    <h2>6. Keutamaan Sholat Sunnah</h2>
+
+    <p class="penjelasan-justify">
+      Sholat sunnah memiliki keutamaan yang sangat besar.
+      Selain menambah pahala, sholat sunnah juga menjadi
+      amalan tambahan untuk menyempurnakan kekurangan
+      dalam sholat wajib. Salah satu contohnya adalah
+      sholat sunnah rawatib dan tahajud.
+    </p>
+
+    <p class="penjelasan-justify">
+      Rasulullah SAW juga mengajarkan umatnya untuk
+      membiasakan sholat sunnah, seperti sholat witir
+      dan sholat malam. Amalan sunnah hendaknya dilakukan
+      dengan ikhlas dan mengikuti tuntunan Rasulullah SAW.
+    </p>
+
+    <h2>7. Hadis tentang Sholat Sunnah Witir</h2>
+
+    <div class="dalil">
+
+      <p class="arab">
+        اجْعَلُوا آخِرَ صَلَاتِكُمْ بِاللَّيْلِ وِتْرًا
+      </p>
+
+      <p>
+        <b>Artinya:</b> "Jadikanlah akhir sholat kalian
+        di malam hari adalah sholat witir."
+      </p>
+
+      <p>
+        <b>(HR. Bukhari no. 998 dan Muslim no. 751)</b>
+      </p>
+
+      <p>
+        Hadis ini menjelaskan anjuran menjadikan
+        sholat witir sebagai penutup sholat malam.
+      </p>
+
+    </div>
+
+    <h2>8. Perbedaan Sholat Wajib dan Sholat Sunnah</h2>
+
+    <p class="penjelasan-justify">
+      Sholat wajib harus dilaksanakan dan tidak boleh
+      ditinggalkan tanpa alasan yang dibenarkan oleh
+      syariat. Sedangkan sholat sunnah merupakan ibadah
+      tambahan yang dianjurkan untuk dikerjakan.
+      Keduanya memiliki keutamaan dan menjadi bentuk
+      ketaatan kepada Allah SWT.
+    </p>
+
+    <h2>9. Kesimpulan</h2>
+
+    <div class="kesimpulan">
+      Sholat wajib merupakan kewajiban utama yang harus
+      dijaga oleh setiap muslim. Sementara itu, sholat
+      sunnah menjadi amalan tambahan untuk mendekatkan
+      diri kepada Allah SWT dan menyempurnakan ibadah.
+      Oleh karena itu, jangan hanya menjaga sholat wajib,
+      tetapi biasakan juga mengerjakan sholat sunnah
+      sesuai kemampuan dan tuntunan Rasulullah SAW.
+    </div>
+
+  </main>
+
+</body>
+</html>

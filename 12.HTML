@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12 Doa Iftitah Sesuai Sunnah - Muslim.or.id</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .top-header {
+      background-color: #ffffff;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .brand-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 24px;
+      font-weight: bold;
+      color: #3D2218;
+      line-height: 1.2;
+    }
+
+    .brand-tagline {
+      font-size: 12px;
+      color: #666;
+    }
+
+    .btn-donasi {
+      background-color: #A86952;
+      color: #ffffff;
+      padding: 8px 18px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .btn-donasi:hover {
+      background-color: #3D2218;
+    }
+
+    .navbar {
+      background-color: #A86952;
+      padding: 0 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-link {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 14px 16px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .nav-link:hover {
+      background-color: #3D2218;
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #ffffff;
+      min-width: 210px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      list-style: none;
+      border-top: 3px solid #d4af37;
+    }
+
+    .nav-item:hover .dropdown-menu {
+      display: block;
+    }
+
+    .dropdown-menu li a {
+      display: block;
+      padding: 10px 16px;
+      color: #333;
+      text-decoration: none;
+      font-size: 14px;
+      border-bottom: 1px solid #f0f0f0;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .dropdown-menu li a:hover {
+      background-color: #f4f6f9;
+      color: #3D2218;
+      padding-left: 20px;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      padding: 6px 12px;
+      border: none;
+      border-radius: 4px 0 0 4px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .search-box button {
+      padding: 6px 12px;
+      border: none;
+      background-color: #d4af37;
+      color: #3D2218;
+      font-weight: bold;
+      border-radius: 0 4px 4px 0;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .search-box button:hover {
+      background-color: #b8962e;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: #ffffff;
+      padding: 30px 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .container h1 {
+      color: #3D2218;
+      margin-bottom: 15px;
+      font-size: 24px;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    .container h2 {
+      color: #3D2218;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .penjelasan-justify {
+      text-align: justify;
+      text-justify: inter-word;
+      font-size: 15px;
+      color: #444;
+      margin-bottom: 15px;
+    }
+
+    .gambar-materi {
+      display: block;
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      margin: 15px auto 25px;
+      border-radius: 8px;
+    }
+
+    .dalil {
+      background-color: #f8f1e9;
+      border-left: 4px solid #A86952;
+      padding: 18px 22px;
+      margin: 15px 0 22px;
+      border-radius: 5px;
+      text-align: center;
+    }
+
+    .arab {
+      font-size: 24px;
+      line-height: 2.1;
+      color: #3D2218;
+      direction: rtl;
+      margin-bottom: 12px;
+    }
+
+    .latin {
+      font-size: 14px;
+      font-style: italic;
+      color: #6b4436;
+      margin-bottom: 8px;
+    }
+
+    .arti {
+      font-size: 15px;
+      color: #444;
+    }
+
+    .sumber {
+      font-size: 13px;
+      color: #777;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+
+    .container ul {
+      margin-left: 25px;
+      margin-bottom: 15px;
+      color: #444;
+      font-size: 15px;
+    }
+
+    .referensi {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #eee;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .referensi a {
+      color: #A86952;
+      text-decoration: none;
+    }
+
+    .referensi a:hover {
+      color: #3D2218;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .top-header {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .navbar {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px 5%;
+      }
+
+      .nav-menu {
+        flex-direction: column;
+      }
+
+      .dropdown-menu {
+        position: static;
+        box-shadow: none;
+        border-top: none;
+        background-color: #3D2218;
+      }
+
+      .dropdown-menu li a {
+        color: #ffffff;
+        padding-left: 30px;
+      }
+
+      .search-box {
+        margin-top: 10px;
+      }
+
+      .search-box input {
+        width: 100%;
+      }
+
+      .container {
+        margin: 15px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header dan Logo -->
+  <header class="top-header">
+    <a href="#" class="brand-wrapper">
+      <img src="1.PNG" alt="Logo Muslim.or.id" class="brand-logo">
+
+      <div class="brand-text">
+        <span class="brand-title">KIZIA.MUSLIM</span>
+        <span class="brand-tagline">Memurnikan Aqidah Menebarkan Sunnah</span>
+      </div>
+    </a>
+
+    <a href="#referensi" class="btn-donasi">Referensi</a>
+  </header>
+
+  <!-- Navigasi -->
+  <nav class="navbar">
+    <ul class="nav-menu">
+      <li class="nav-item">
+        <a href="INDEX.HTML" class="nav-link">Beranda</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="keutamaan.html" class="nav-link">Keutamaan Sholat</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="sifat.HTML" class="nav-link">Sifat Sholat Nabi</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="tata.HTML" class="nav-link">Tata Cara Sholat</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="12.HTML" class="nav-link">12 Doa Iftitah</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="dzikir.HTML" class="nav-link">Dzikir Setelah Sholat</a>
+      </li>
+    </ul>
+
+    <form class="search-box" action="#" method="GET">
+      <input type="text" placeholder="Cari artikel...">
+      <button type="submit">Cari</button>
+    </form>
+  </nav>
+
+  <!-- Isi Materi -->
+  <main class="container">
+
+    <h1>12 DOA IFTITAH SESUAI SUNNAH NABI</h1>
+
+    <center>
+      <img src="12.JFIF"
+           alt="Ilustrasi Doa Iftitah dalam Sholat"
+           class="gambar-materi">
+    </center>
+
+    <p class="penjelasan-justify">
+      Doa iftitah (istiftah) adalah doa pembuka yang dibaca secara sirr (lirih) setelah takbiratul ihram dan sebelum membaca ta'awudz serta surah Al-Fatihah pada rakaat pertama sholat. Hukum membacanya adalah <b>sunnah</b> menurut jumhur ulama. Sebagaimana dijelaskan dalam kitab <i>Sifat Shalat Nabi</i> karya Syaikh Muhammad Nashiruddin Al-Albani yang dirangkum oleh Rumaysho.com, terdapat 12 macam bacaan doa iftitah yang shahih dari Rasulullah SAW dan dapat dibaca secara bergantian.
+    </p>
+
+    <!-- Doa 1 -->
+    <h2>1. Doa Iftitah Pertama (Allahumma Baa'id...)</h2>
+    <p class="penjelasan-justify">
+      Bacaan ini sering dibaca Rasulullah SAW dalam sholat wajib (fardhu).
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ
+      </p>
+      <p class="latin">
+        "Allaahumma baa'id bainii wa baina khathaayaaya kamaa baa'adta bainal masyriqi wal maghrib. Allaahumma naqqinii minal khathaayaa kamaa yunaqqats tsaubul abyadhu minad danas. Allaahummaghsil khathaayaaya bil maa-i wats tsalji wal barad."
+      </p>
+      <p class="arti">
+        "Ya Allah, jauhkanlah antara aku dan kesalahan-kesalahanku sebagaimana Engkau menjauhkan antara timur dan barat. Ya Allah, sucikanlah aku dari kesalahan-kesalahan sebagaimana pakaian putih disucikan dari kotoran. Ya Allah, cucilah kesalahan-kesalahanku dengan air, salju, dan embun."
+      </p>
+      <p class="sumber">(HR. Bukhari no. 744 dan Muslim no. 598)</p>
+    </div>
+
+    <!-- Doa 2 -->
+    <h2>2. Doa Iftitah Kedua (Wajjahtu Wajhiya...)</h2>
+    <p class="penjelasan-justify">
+      Bacaan ini sering dibaca oleh Nabi SAW baik dalam sholat wajib maupun sholat sunnah.
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ، إِنَّ صَلاَتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ، لاَ شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ، اللَّهُمَّ أَنْتَ الْمَلِكُ لاَ إِلَهَ إِلاَّ أَنْتَ، أَنْتَ رَبِّي وَأَنَا عَبْدُكَ، ظَلَمْتُ نَفْسِي وَاعْتَرَفْتُ بِذَنْبِي فَاغْفِرْ لِي ذُنُوبِي جَمِيعًا إِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ، وَاهْدِنِي لأَحْسَنِ الأَخْلاَقِ لاَ يَهْدِي لأَحْسَنِهَا إِلاَّ أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا لاَ يَصْرِفُ عَنِّي سَيِّئَهَا إِلاَّ أَنْتَ، لَبَّيْكَ وَسَعْدَيْكَ وَالْخَيْرُ كُلُّهُ فِي يَدَيْكَ، وَالشَّرُّ لَيْسَ إِلَيْكَ، أَنَا بِكَ وَإِلَيْكَ، تَبَارَكْتَ وَتَعَالَيْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ
+      </p>
+      <p class="latin">
+        "Wajjahtu wajhiya lilladzii fatharas samaawaati wal ardha haniifan wa maa anaa minal musyrikiin. Inna shalaatii wa nusukii wa mahyaaya wa mamaatii lillaahi rabbil 'aalamiin. Laa syariika lahu wa bidzaalika umirtu wa anaa minal muslimiin. Allaahumma antal maliku laa ilaaha illaa anta, anta rabbii wa anaa 'abduka, zhalamtu nafsii wa'taraftu bidzanbii faghfir lii dzunuubii jamii'an innahu laa yaghfirudz dzunuuba illaa anta..."
+      </p>
+      <p class="arti">
+        "Aku hadapkan wajahku kepada Dzat yang menciptakan langit dan bumi dengan lurus dan aku bukanlah termasuk orang-orang musyrik. Sesungguhnya sholatku, ibadahku, hidupku dan matiku hanya untuk Allah Rabb semesta alam. Tiada sekutu bagi-Nya, demikianlah aku diperintahkan dan aku termasuk orang-orang muslim. Ya Allah, Engkau adalah Raja, tiada sesembahan yang berhak disembah kecuali Engkau. Engkau Rabbku dan aku hamba-Mu..."
+      </p>
+      <p class="sumber">(HR. Muslim no. 771)</p>
+    </div>
+
+    <!-- Doa 3 -->
+    <h2>3. Doa Iftitah Ketiga (Versi Ringkas Wajjahtu Wajhiya)</h2>
+    <p class="penjelasan-justify">
+      Bacaan ini serupa dengan bacaan kedua namun tanpa lafaz <i>"Allaahumma antal maliku..."</i> hingga akhir, dengan tambahan di akhirnya:
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالأَرْضَ حَنِيفًا مُسْلِمًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ، إِنَّ صَلاَتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ، لاَ شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا أَوَّلُ الْمُسْلِمِينَ، اللَّهُمَّ أَنْتَ الْمَلِكُ لاَ إِلَهَ إِلاَّ أَنْتَ سُبْحَانَكَ وَبِحَمْدِكَ
+      </p>
+      <p class="latin">
+        "Wajjahtu wajhiya lilladzii fatharas samaawaati wal ardha haniifan musliman wa maa anaa minal musyrikiin... wa anaa awwalul muslimiin. Allaahumma antal maliku laa ilaaha illaa anta subhaanaka wa bihamdika."
+      </p>
+      <p class="arti">
+        "Aku hadapkan wajahku kepada Dzat yang menciptakan langit dan bumi dalam keadaan lurus dan berserah diri, dan aku bukanlah termasuk orang-orang musyrik... dan aku adalah orang yang pertama-tama berserah diri (di antara umat ini). Ya Allah, Engkaulah Raja, tiada sesembahan yang berhak disembah melainkan Engkau, Mahasuci Engkau dan segala puji bagi-Mu."
+      </p>
+      <p class="sumber">(HR. An-Nasa'i no. 897, shahih menurut Syaikh Al-Albani)</p>
+    </div>
+
+    <!-- Doa 4 -->
+    <h2>4. Doa Iftitah Keempat (Subhaanakallaahumma...)</h2>
+    <p class="penjelasan-justify">
+      Doa yang sangat ringkas dan sering diamalkan oleh para sahabat serta generasi salaf.
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلاَ إِلَهَ غَيْرُكَ
+      </p>
+      <p class="latin">
+        "Subhaanakallaahumma wa bihamdika, wa tabaarakasmuka, wa ta'aalaa jadduka, wa laa ilaaha ghairuka."
+      </p>
+      <p class="arti">
+        "Mahasuci Engkau ya Allah dan segala puji bagi-Mu, Mahamulia nama-Mu, Mahatinggi keagungan-Mu, dan tiada sesembahan yang berhak disembah selain Engkau."
+      </p>
+      <p class="sumber">(HR. Abu Daud no. 776 dan Tirmidzi no. 243)</p>
+    </div>
+
+    <!-- Doa 5 -->
+    <h2>5. Doa Iftitah Kelima (Tambahan Tahlil & Takbir)</h2>
+    <p class="penjelasan-justify">
+      Sama seperti bacaan keempat di atas, namun ditambah bacaan tahlil dan takbir masing-masing tiga kali, biasanya dibaca Nabi SAW pada sholat malam.
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلاَ إِلَهَ غَيْرُكَ، لاَ إِلَهَ إِلاَّ اللَّهُ (٣×)، اللَّهُ أَكْبَرُ كَبِيرًا (٣×)
+      </p>
+      <p class="latin">
+        "Subhaanakallaahumma wa bihamdika, wa tabaarakasmuka, wa ta'aalaa jadduka, wa laa ilaaha ghairuka. Laa ilaaha illallaah (3x), Allaahu akbar kabiiraa (3x)."
+      </p>
+      <p class="arti">
+        "Mahasuci Engkau ya Allah dan segala puji bagi-Mu, Mahamulia nama-Mu, Mahatinggi keagungan-Mu, tiada sesembahan yang berhak disembah selain Engkau. Tiada sesembahan yang berhak disembah selain Allah (3x), Allah Mahabesar dengan sebesar-besarnya (3x)."
+      </p>
+      <p class="sumber">(HR. Abu Daud no. 775, shahih menurut Syaikh Al-Albani)</p>
+    </div>
+
+    <!-- Doa 6 -->
+    <h2>6. Doa Iftitah Keenam (Allaahu Akbar Kabiiraa...)</h2>
+    <p class="penjelasan-justify">
+      Doa ini dibaca oleh salah seorang sahabat di belakang Nabi SAW, lalu Rasulullah memujinya bahwa pintu-pintu langit dibuka karena doa tersebut.
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        اللَّهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلاً
+      </p>
+      <p class="latin">
+        "Allaahu akbar kabiiraa, wal hamdu lillaahi katsiiraa, wa subhaanallaahi bukratan wa ashiilaa."
+      </p>
+      <p class="arti">
+        "Allah Mahabesar dengan sebesar-besarnya, segala puji bagi Allah dengan pujian yang banyak, dan Mahasuci Allah pada waktu pagi dan petang."
+      </p>
+      <p class="sumber">(HR. Muslim no. 601)</p>
+    </div>
+
+    <!-- Doa 7 -->
+    <h2>7. Doa Iftitah Ketujuh (Alhamdulillaahi Hamdan Katsiiran...)</h2>
+    <p class="penjelasan-justify">
+      Rasulullah SAW bersabda bahwa ada dua belas malaikat yang berebut mencatat dan mengangkat bacaan ini ke langit.
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ
+      </p>
+      <p class="latin">
+        "Alhamdulillaahi hamdan katsiiran thayyiban mubaarakan fiih."
+      </p>
+      <p class="arti">
+        "Segala puji bagi Allah dengan pujian yang banyak, baik, dan penuh keberkahan di dalamnya."
+      </p>
+      <p class="sumber">(HR. Muslim no. 600)</p>
+    </div>
+
+    <!-- Doa 8 -->
+    <h2>8. Doa Iftitah Kedelapan (Allaahumma Lakal Hamdu...)</h2>
+    <p class="penjelasan-justify">
+      Bacaan panjang ini biasa dibaca oleh Nabi SAW ketika melaksanakan sholat malam (tahajud).
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ نُورُ السَّمَاوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ الْحَقُّ، وَوَعْدُكَ حَقٌّ، وَقَوْلُكَ حَقٌّ، وَلِقَاؤُكَ حَقٌّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالسَّاعَةُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمُحَمَّدٌ حَقٌّ، اللَّهُمَّ لَكَ أَسْلَمْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَبِكَ آمَنْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، وَإِلَيْكَ حَاكَمْتُ، فَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ لاَ إِلَهَ إِلاَّ أَنْتَ
+      </p>
+      <p class="latin">
+        "Allaahumma lakal hamdu anta nuurus samaawaati wal ardhi wa man fiihinna, wa lakal hamdu anta qayyimus samaawaati wal ardhi wa man fiihinna, wa lakal hamdu antal haqqu, wa wa'duka haqqun, wa qauluka haqqun, wa liqaa-uka haqqun, wal jannatu haqqun, wan naaru haqqun, was saa'atu haqqun, wan nabiyyuuna haqqun, wa muhammadun haqqun..."
+      </p>
+      <p class="arti">
+        "Ya Allah, bagi-Mu segala puji, Engkau cahaya langit dan bumi serta apa yang ada di dalamnya. Bagi-Mu segala puji, Engkau penegak langit dan bumi serta apa yang ada di dalamnya. Bagi-Mu segala puji, Engkau adalah Al-Haq (Mahabenar), janji-Mu benar, firman-Mu benar, pertemuan dengan-Mu benar, surga itu benar, neraka itu benar, hari kiamat itu benar, para nabi itu benar, dan Muhammad itu benar..."
+      </p>
+      <p class="sumber">(HR. Bukhari no. 1120 dan Muslim no. 769)</p>
+    </div>
+
+    <!-- Doa 9 -->
+    <h2>9. Doa Iftitah Kesembilan (Allaahumma Rabba Jibriila...)</h2>
+    <p class="penjelasan-justify">
+      Doa ini juga dibaca oleh Rasulullah SAW saat membuka sholat malam beliau.
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        اللَّهُمَّ رَبَّ جِبْرِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَاوَاتِ وَالأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ، اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ
+      </p>
+      <p class="latin">
+        "Allaahumma rabba jibriila wa miikaa-iila wa israafiila, faathiras samaawaati wal ardhi, 'aalimal ghaibi wasy syahaadati, anta tahkumu baina 'ibaadika fiimaa kaanuu fiihi yakhtalifuun. Ihdinii limakhtulifa fiihi minal haqqi bi-idznika, innaka tahdii man tasyaa-u ilaa shiraathin mustaqiim."
+      </p>
+      <p class="arti">
+        "Ya Allah, Rabb Jibril, Mikail, dan Israfil. Pencipta langit dan bumi, Yang Maha Mengetahui perkara ghaib dan nyata. Engkau memutuskan di antara hamba-hamba-Mu dalam perkara yang mereka perselisihkan. Tunjukilah aku kepada kebenaran dari apa yang diperselisihkan dengan izin-Mu. Sesungguhnya Engkau memberi petunjuk siapa saja yang Engkau kehendaki ke jalan yang lurus."
+      </p>
+      <p class="sumber">(HR. Muslim no. 770)</p>
+    </div>
+
+    <!-- Doa 10 -->
+    <h2>10. Doa Iftitah Kesepuluh (Takbir, Tahmid, Tasbih, Istighfar 10x)</h2>
+    <p class="penjelasan-justify">
+      Bacaan dzikir berulang sebanyak 10 kali yang dibaca pada pembukaan sholat malam.
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        اللَّهُ أَكْبَرُ (١٠×)، الْحَمْدُ لِلَّهِ (١٠×)، سُبْحَانَ اللَّهِ (١٠×)، لاَ إِلَهَ إِلاَّ اللَّهُ (١٠×)، أَسْتَغْفِرُ اللَّهَ (١٠×)، اللَّهُمَّ اغْفِرْ لِي وَاهْدِنِي وَارْزُقْنِي وَعَافِنِي (١٠×)، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الضِّيقِ يَوْمَ الْحِسَابِ (١٠×)
+      </p>
+      <p class="latin">
+        "Allaahu akbar (10x), Alhamdulillaah (10x), Subhaanallaah (10x), Laa ilaaha illallaah (10x), Astaghfirullaah (10x), Allaahummaghfir lii wahdinii warzuqnii wa 'aafinii (10x), Allaahumma innii a'uudzu bika minadh dhiiqi yaumal hisaab (10x)."
+      </p>
+      <p class="arti">
+        "Allah Mahabesar (10x), Segala puji bagi Allah (10x), Mahasuci Allah (10x), Tiada sesembahan yang berhak disembah selain Allah (10x), Aku memohon ampun kepada Allah (10x), Ya Allah ampunilah aku, berilah aku petunjuk, berilah aku rezeki, dan berilah aku keselamatan (10x), Ya Allah aku berlindung kepada-Mu dari kesempitan pada hari hisab (10x)."
+      </p>
+      <p class="sumber">(HR. Ahmad 6/143 dan Thabrani, hasan shahih menurut Syaikh Al-Albani)</p>
+    </div>
+
+    <!-- Doa 11 -->
+    <h2>11. Doa Iftitah Kesebelas (Allaahu Akbar 3x, Dzul Malakuuti...)</h2>
+    <p class="penjelasan-justify">
+      Bacaan pengagungan Allah yang juga dibaca Rasulullah SAW ketika memulai sholat malam.
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        اللَّهُ أَكْبَرُ (٣×) ذُو الْمَلَكُوتِ وَالْجَبَرُوتِ وَالْكِبْرِيَاءِ وَالْعَظَمَةِ
+      </p>
+      <p class="latin">
+        "Allaahu akbar (3x), dzul malakuuti wal jabaruuti wal kibriyaa-i wal 'azhamah."
+      </p>
+      <p class="arti">
+        "Allah Mahabesar (3x), Pemilik seluruh kerajaan, kekuasaan, kesombongan (keagungan), dan kebesaran."
+      </p>
+      <p class="sumber">(HR. Ath-Thayalisi dan Ath-Thabrani dengan sanad shahih)</p>
+    </div>
+
+    <!-- Doa 12 -->
+    <h2>12. Doa Iftitah Kedua Belas (Gabungan Allaahu Akbar Kabiiraa)</h2>
+    <p class="penjelasan-justify">
+      Variasi bacaan takbir dan tasbih pembuka sholat yang diajarkan dalam sunnah Nabi SAW.
+    </p>
+    <div class="dalil">
+      <p class="arab">
+        اللَّهُ أَكْبَرُ كَبِيرًا (٣×)، سُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلاً (٣×)، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الشَّيْطَانِ مِنْ نَفْخِهِ وَنَفْثِهِ وَهَمْزِهِ
+      </p>
+      <p class="latin">
+        "Allaahu akbar kabiiraa (3x), subhaanallaahi bukratan wa ashiilaa (3x), Allaahumma innii a'uudzu bika minasy syaithaani min nafkhihi wa naftsihi wa hamzih."
+      </p>
+      <p class="arti">
+        "Allah Mahabesar dengan sebesar-besarnya (3x), Mahasuci Allah pada waktu pagi dan petang (3x), Ya Allah sesungguhnya aku berlindung kepada-Mu dari setan, dari tiupannya (kesombongan), semburannya (syair tercela), dan bisikannya."
+      </p>
+      <p class="sumber">(HR. Abu Daud no. 764 dan Ibnu Majah no. 807)</p>
+    </div>
+
+    <h2>Catatan Penting dalam Mengamalkan Doa Iftitah</h2>
+    <ul>
+      <li><b>Dibaca lirih (sirr):</b> Doa iftitah dibaca pelan sehingga hanya terdengar oleh diri sendiri, baik pada sholat jahriyah (bersuara) maupun sirriyah.</li>
+      <li><b>Tidak perlu menggabungkan semuanya:</b> Cukup pilih salah satu bacaan di atas pada setiap sholat, dan disunnahkan memvariasikannya di waktu sholat yang berbeda agar menghidupkan seluruh sunnah Nabi SAW.</li>
+      <li><b>Kondisi makmum masbuq:</b> Jika makmum mendapati imam sudah rukuk atau hampir rukuk, maka doa iftitah ditinggalkan agar tidak tertinggal rakaat.</li>
+    </ul>
+
+  </main>
+
+</body>
+</html>

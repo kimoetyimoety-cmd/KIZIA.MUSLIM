@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tata Cara Sholat Nabi - Muslim.or.id</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .top-header {
+      background-color: #ffffff;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .brand-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 24px;
+      font-weight: bold;
+      color: #3D2218;
+      line-height: 1.2;
+    }
+
+    .brand-tagline {
+      font-size: 12px;
+      color: #666;
+    }
+
+    .btn-donasi {
+      background-color: #A86952;
+      color: #ffffff;
+      padding: 8px 18px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .btn-donasi:hover {
+      background-color: #3D2218;
+    }
+
+    .navbar {
+      background-color: #A86952;
+      padding: 0 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-link {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 14px 16px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .nav-link:hover {
+      background-color: #3D2218;
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #ffffff;
+      min-width: 210px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      list-style: none;
+      border-top: 3px solid #d4af37;
+    }
+
+    .nav-item:hover .dropdown-menu {
+      display: block;
+    }
+
+    .dropdown-menu li a {
+      display: block;
+      padding: 10px 16px;
+      color: #333;
+      text-decoration: none;
+      font-size: 14px;
+      border-bottom: 1px solid #f0f0f0;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .dropdown-menu li a:hover {
+      background-color: #f4f6f9;
+      color: #3D2218;
+      padding-left: 20px;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      padding: 6px 12px;
+      border: none;
+      border-radius: 4px 0 0 4px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .search-box button {
+      padding: 6px 12px;
+      border: none;
+      background-color: #d4af37;
+      color: #3D2218;
+      font-weight: bold;
+      border-radius: 0 4px 4px 0;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .search-box button:hover {
+      background-color: #b8962e;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: #ffffff;
+      padding: 30px 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .container h1 {
+      color: #3D2218;
+      margin-bottom: 15px;
+      font-size: 24px;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    .container h2 {
+      color: #3D2218;
+      margin-top: 25px;
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .penjelasan-justify {
+      text-align: justify;
+      text-justify: inter-word;
+      font-size: 15px;
+      color: #444;
+      margin-bottom: 15px;
+    }
+
+    .gambar-utama {
+      display: block;
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      margin: 15px auto 25px;
+      border-radius: 8px;
+    }
+
+    .dalil {
+      background-color: #f8f1e9;
+      border-left: 4px solid #A86952;
+      padding: 18px;
+      margin: 15px 0;
+      border-radius: 5px;
+      text-align: center;
+    }
+
+    .arab {
+      font-size: 24px;
+      line-height: 2;
+      color: #3D2218;
+      direction: rtl;
+      margin-bottom: 10px;
+    }
+
+    .arti {
+      font-size: 15px;
+      color: #444;
+    }
+
+    .sumber {
+      font-size: 13px;
+      color: #777;
+      margin-top: 8px;
+    }
+
+    .container ul {
+      margin-left: 25px;
+      margin-bottom: 15px;
+      color: #444;
+      font-size: 15px;
+    }
+
+    .referensi a {
+      color: #A86952;
+      text-decoration: none;
+    }
+
+    .referensi a:hover {
+      color: #3D2218;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .top-header {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .navbar {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px 5%;
+      }
+
+      .nav-menu {
+        flex-direction: column;
+      }
+
+      .dropdown-menu {
+        position: static;
+        box-shadow: none;
+        border-top: none;
+        background-color: #3D2218;
+      }
+
+      .dropdown-menu li a {
+        color: #ffffff;
+        padding-left: 30px;
+      }
+
+      .search-box {
+        margin-top: 10px;
+      }
+
+      .search-box input {
+        width: 100%;
+      }
+
+      .container {
+        margin: 15px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header dan Logo -->
+  <header class="top-header">
+    <a href="#" class="brand-wrapper">
+      <img src="1.PNG" alt="Logo Muslim.or.id" class="brand-logo">
+
+      <div class="brand-text">
+        <span class="brand-title">KIZIA.MUSLIM</span>
+        <span class="brand-tagline">Memurnikan Aqidah Menebarkan Sunnah</span>
+      </div>
+    </a>
+
+    <a href="#referensi" class="btn-donasi">Referensi</a>
+  </header>
+
+  <!-- Navigasi -->
+  <nav class="navbar">
+    <ul class="nav-menu">
+      <li class="nav-item">
+        <a href="INDEX.HTML" class="nav-link">Beranda</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="keutamaan.html" class="nav-link">Keutamaan Sholat</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="sifat.HTML" class="nav-link">Sifat Sholat Nabi</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="tata.HTML" class="nav-link">Tata Cara Sholat</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="12.HTML" class="nav-link">12 Doa Iftitah</a>
+      </li>
+
+      <li class="nav-item">
+        <a href="dzikir.HTML" class="nav-link">Dzikir Setelah Sholat</a>
+      </li>
+    </ul>
+
+    <form class="search-box" action="#" method="GET">
+      <input type="text" placeholder="Cari artikel...">
+      <button type="submit">Cari</button>
+    </form>
+  </nav>
+
+  <!-- Isi Materi -->
+  <main class="container">
+
+    <h1>TATA CARA SHOLAT NABI</h1>
+
+    <center>
+      <img src="nabi.JFIF"
+           alt="Ilustrasi ibadah sholat"
+           class="gambar-materi">
+    </center>
+
+    <h2>1. Pengertian Tata Cara Sholat</h2>
+
+    <p class="penjelasan-justify">
+      Tata cara sholat Nabi adalah cara melaksanakan ibadah sholat
+      sebagaimana yang dicontohkan oleh Rasulullah SAW. Tata cara
+      tersebut meliputi gerakan, bacaan, dan urutan sholat yang
+      dilakukan dengan benar serta penuh ketenangan.
+    </p>
+
+    <h2>2. Dalil Tata Cara Sholat Nabi</h2>
+
+    <p class="penjelasan-justify">
+      Rasulullah SAW mengajarkan umatnya agar melaksanakan sholat
+      sesuai dengan cara yang beliau contohkan.
+    </p>
+
+    <div class="dalil">
+      <p class="arab">
+        صَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي
+      </p>
+
+      <p class="arti">
+        "Sholatlah kalian sebagaimana kalian melihat aku sholat."
+      </p>
+
+      <p class="sumber">
+        (HR. Bukhari no. 631)
+      </p>
+    </div>
+
+    <h2>3. Urutan Tata Cara Sholat</h2>
+
+    <p class="penjelasan-justify">
+      Berikut urutan gerakan sholat yang dijelaskan dalam pembahasan
+      sifat sholat Nabi:
+    </p>
+
+    <ul>
+      <li>
+        <b>Niat:</b> Menghadirkan niat sholat di dalam hati sesuai
+        dengan sholat yang akan dikerjakan.
+      </li>
+
+      <li>
+        <b>Takbiratul Ihram:</b> Mengangkat kedua tangan sejajar
+        pundak atau telinga, kemudian mengucapkan "Allahu Akbar".
+      </li>
+
+      <li>
+        <b>Bersedekap:</b> Meletakkan tangan kanan di atas tangan
+        kiri ketika berdiri.
+      </li>
+
+      <li>
+        <b>Membaca Al-Fatihah:</b> Membaca surah Al-Fatihah pada
+        setiap rakaat.
+      </li>
+
+      <li>
+        <b>Membaca Surah Al-Qur'an:</b> Membaca surah atau ayat
+        Al-Qur'an setelah Al-Fatihah pada rakaat tertentu.
+      </li>
+
+      <li>
+        <b>Rukuk:</b> Membungkukkan badan, meletakkan kedua tangan
+        pada lutut, dan menjaga punggung tetap rata.
+      </li>
+
+      <li>
+        <b>I'tidal:</b> Bangkit dari rukuk hingga berdiri tegak
+        kembali sambil membaca bacaan i'tidal.
+      </li>
+
+      <li>
+        <b>Sujud:</b> Bersujud menggunakan tujuh anggota tubuh,
+        yaitu dahi dan hidung, kedua telapak tangan, kedua lutut,
+        serta ujung kedua kaki.
+      </li>
+
+      <li>
+        <b>Duduk di antara dua sujud:</b> Duduk dengan tenang
+        setelah sujud pertama, kemudian membaca doa.
+      </li>
+
+      <li>
+        <b>Sujud kedua:</b> Melakukan sujud kembali seperti sujud
+        pertama.
+      </li>
+
+      <li>
+        <b>Tasyahud:</b> Duduk untuk membaca tahiyat sesuai dengan
+        jumlah rakaat sholat.
+      </li>
+
+      <li>
+        <b>Salam:</b> Mengakhiri sholat dengan mengucapkan salam
+        sambil menoleh ke kanan dan ke kiri.
+      </li>
+    </ul>
+
+    <h2>4. Bacaan dalam Gerakan Sholat</h2>
+
+    <p class="penjelasan-justify">
+      Setiap gerakan sholat memiliki bacaan yang diajarkan oleh
+      Rasulullah SAW. Beberapa bacaan yang sering dibaca adalah:
+    </p>
+
+    <div class="dalil">
+      <p><b>Ketika Rukuk</b></p>
+      <p class="arab">
+        سُبْحَانَ رَبِّيَ الْعَظِيمِ
+      </p>
+      <p class="arti">
+        "Mahasuci Tuhanku Yang Mahaagung."
+      </p>
+    </div>
+
+    <div class="dalil">
+      <p><b>Ketika Sujud</b></p>
+      <p class="arab">
+        سُبْحَانَ رَبِّيَ الْأَعْلَى
+      </p>
+      <p class="arti">
+        "Mahasuci Tuhanku Yang Mahatinggi."
+      </p>
+    </div>
+
+    <div class="dalil">
+      <p><b>Ketika Bangkit dari Rukuk</b></p>
+      <p class="arab">
+        سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ
+      </p>
+      <p class="arti">
+        "Allah mendengar orang yang memuji-Nya."
+      </p>
+    </div>
+
+    <h2>5. Pentingnya Thuma'ninah dalam Sholat</h2>
+
+    <p class="penjelasan-justify">
+      Thuma'ninah adalah sikap tenang ketika melakukan setiap
+      gerakan sholat. Kita tidak boleh terburu-buru ketika rukuk,
+      i'tidal, sujud, maupun duduk di antara dua sujud.
+      Setiap gerakan harus dilakukan dengan tenang hingga
+      anggota tubuh berada pada posisinya.
+    </p>
+
+    <div class="dalil">
+      <p class="arti">
+        Rasulullah SAW pernah mengajarkan seseorang yang belum
+        benar sholatnya agar rukuk, bangkit, sujud, dan duduk
+        dengan tenang sebelum melanjutkan gerakan berikutnya.
+      </p>
+
+      <p class="sumber">
+        (HR. Bukhari no. 793 dan Muslim no. 397)
+      </p>
+    </div>
+
+    <h2>6. Kesimpulan</h2>
+
+    <p class="penjelasan-justify">
+      Tata cara sholat Nabi merupakan tuntunan yang perlu dipelajari
+      oleh setiap muslim. Kita dianjurkan untuk mengikuti contoh
+      Rasulullah SAW, memperhatikan bacaan dan gerakan sholat,
+      serta melaksanakannya dengan tenang dan khusyuk.
+    </p>
+
+
+</body>
+</html>
